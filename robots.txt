@@ -20,6 +20,7 @@ Disallow: /
 User-agent: Bytespider
 Disallow: /
 
+Sitemap: https://docs.swmansion.com/argent/sitemap.xml
 Sitemap: https://docs.swmansion.com/cairo-debugger/sitemap.xml
 Sitemap: https://docs.swmansion.com/cairo-lint/sitemap.xml
 Sitemap: https://docs.swmansion.com/cairols/sitemap.xml

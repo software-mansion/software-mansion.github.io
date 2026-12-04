@@ -14,6 +14,10 @@ Each project below is a separate documentation site served from this domain. Whe
 - [React Native WHIP/WHEP](https://docs.swmansion.com/react-native-whip-whep/): Documentation for react-native-whip-whep
 - [npx setup-ci](https://docs.swmansion.com/setup-ci/): Quickly bootstrap CI for your React Native app
 
+## AI agents
+
+- [Argent](https://docs.swmansion.com/argent/): An agentic toolkit that gives your AI assistant direct access to simulators, emulators, devices, TVs and desktop apps.
+
 ## Cairo and Starknet
 
 - [Scarb](https://docs.swmansion.com/scarb/): Scarb is a build toolchain and package manager for Cairo and Starknet ecosystems.
