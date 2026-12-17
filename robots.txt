@@ -33,3 +33,4 @@ Sitemap: https://docs.swmansion.com/react-native-reanimated/sitemap.xml
 Sitemap: https://docs.swmansion.com/react-native-screens/sitemap.xml
 Sitemap: https://docs.swmansion.com/scarb/sitemap.xml
 Sitemap: https://docs.swmansion.com/setup-ci/sitemap.xml
+Sitemap: https://docs.swmansion.com/tsover/sitemap.xml
