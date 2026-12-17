@@ -45,7 +45,7 @@ Each project below is a separate documentation site served from this domain. Whe
 
 - [TypeGPU](https://docs.swmansion.com/TypeGPU/)
 - [byegl](https://docs.swmansion.com/byegl/)
-- [tsover](https://docs.swmansion.com/tsover/)
+- [tsover](https://docs.swmansion.com/tsover/docs/)
 
 ## Other
 
